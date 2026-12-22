@@ -1,6 +1,6 @@
 # 🎬 Video Replication 1:1 — 把爆款短视频 1:1 复刻出来
 
-**yqiai:** https://api.yqiai.ai
+**元启AI（YQI AI）：** 62个模型一个Key按量付费，Claude/GPT/Gemini/DeepSeek/Grok等，¥10起充未用可退，邀请返利10%可自用可提现，链接 https://api.yqiai.ai
 
 [![skills.sh](https://skills.sh/b/WakeCC/video-replication-1to1-skill)](https://skills.sh/WakeCC/video-replication-1to1-skill)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
