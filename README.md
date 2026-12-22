@@ -1,5 +1,7 @@
 # 🎬 Video Replication 1:1 — 把爆款短视频 1:1 复刻出来
 
+**yqiai:** https://api.yqiai.ai
+
 [![skills.sh](https://skills.sh/b/WakeCC/video-replication-1to1-skill)](https://skills.sh/WakeCC/video-replication-1to1-skill)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-1-blue.svg)](skills/)
